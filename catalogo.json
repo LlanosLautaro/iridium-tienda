@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "actualizado": "2026-12-13T22:32",
+  "apps": [
+    {
+      "id": "iridium",
+      "nombre": "Iridium",
+      "descripcion": "Plataforma de desarrollo humano + IA. Yo dirijo, la IA desarrolla y orienta. Junta proyectos, plan, diseño, preguntas pendientes y el puente PC–celular",
+      "icono": "icono.svg",
+      "publica": "LlanosLautaro",
+      "cambios": "",
+      "publicadaEl": "2026-12-13",
+      "version": 2,
+      "instaladores": "LlanosLautaro/iridium-tienda-apps",
+      "android": {
+        "paquete": "ar.iridium.movil"
+      },
+      "ultima": {
+        "android": "0.13.0"
+      },
+      "capturas": 0
+    }
+  ]
+}
