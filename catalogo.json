@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "actualizado": "2026-12-23T21:36",
+  "actualizado": "2026-12-25T16:13",
   "apps": [
     {
       "id": "iridium",
@@ -16,7 +16,7 @@
         "paquete": "ar.iridium.movil"
       },
       "ultima": {
-        "android": "0.25.1"
+        "android": "0.26.0"
       },
       "capturas": 0
     }
